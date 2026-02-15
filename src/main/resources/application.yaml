@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: isopipe-demo
+
+payments:
+  psp: VISA
+  cards:
+    count: 10
+
